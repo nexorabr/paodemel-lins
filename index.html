@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Padaria Confeitaria Pão de Mel | Lins-SP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rammetto+One&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>:root{--az:#173a99;--az2:#0f2a73;--mel:#f4aa00;--mel2:#ffd45e;--cr:#fff5dc;--mr:#3a2108;--ink:#2a1a0a}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Nunito Sans',system-ui,sans-serif;background:var(--cr);color:var(--ink);font-size:17px;line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Rammetto One',serif;font-weight:400;line-height:1.1}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--mel);color:var(--mr);font-weight:800;text-decoration:none;border:3px solid var(--mr);box-shadow:4px 4px 0 var(--mr);border-radius:6px}
+.b2{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;background:var(--az);color:#fff;font-weight:800;text-decoration:none;border-radius:6px}
+.btn.alt{background:#fff}
+nav{background:var(--az2);color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;min-height:60px}
+nav b{font-family:'Rammetto One';font-weight:400;color:var(--mel2);font-size:1.05rem}
+nav .btn{min-height:40px;padding:0 16px;font-size:.9rem;box-shadow:none;border-width:2px}
+.topo{background:var(--az);color:#fff;padding:0}
+.topo .g{display:grid;grid-template-columns:minmax(0,1fr);}
+.topo .ph{aspect-ratio:16/10;overflow:hidden}
+.topo .ph img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px 22px 56px}
+.topo h1{font-size:clamp(2.2rem,9vw,4rem);color:var(--mel2);margin:10px 0 16px}
+.topo p{max-width:30em;margin-bottom:26px;font-size:1.1rem}
+.kick{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;color:#cfe0ff}
+.bts{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--mel);color:var(--mr);padding:22px 0;border-block:3px solid var(--mr)}
+.faixa .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:center;align-items:baseline;font-weight:800}
+.faixa strong{font-family:'Rammetto One';font-weight:400;font-size:2rem}
+h2{font-size:clamp(1.8rem,6vw,2.8rem);margin-bottom:12px;color:var(--az2)}
+.sub{max-width:34em;margin-bottom:34px}
+.vit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:#fff;border:3px solid var(--mr);box-shadow:5px 5px 0 var(--az);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:1/1}.card img{width:100%;height:100%;object-fit:cover}
+.cb{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb h3{font-size:1.05rem;color:var(--az2)}.cb p{font-size:.92rem;flex:1}
+.card:last-child{grid-column:1/-1}
+.card:last-child .pic{aspect-ratio:16/9}
+.casa{background:var(--az2);color:#fff}
+.casa h2{color:var(--mel2)}
+.casa .g{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.casa .pic{border:3px solid var(--mel);border-radius:8px;overflow:hidden;aspect-ratio:4/3}
+.casa img{width:100%;height:100%;object-fit:cover}
+.frase{background:var(--mel);border-block:3px solid var(--mr);text-align:center;padding:64px 0}
+.frase p{font-family:'Rammetto One';font-size:clamp(1.5rem,6vw,2.6rem);color:var(--mr);line-height:1.2;max-width:18em;margin:0 auto}
+.dep{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.dep blockquote{background:#fff;border:3px solid var(--mr);border-radius:8px;padding:24px;box-shadow:5px 5px 0 var(--mel)}
+.dep .st{color:#b87500;letter-spacing:.2em;font-size:1.1rem}
+.dep q{display:block;font-size:1.2rem;margin:10px 0 14px;quotes:none;font-weight:600}
+.dep cite{font-style:normal;font-weight:800;color:var(--az2);font-size:.9rem}
+.como{background:#fff}
+.passos{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);counter-reset:p}
+.passos li{list-style:none;counter-increment:p;padding:20px 20px 20px 74px;position:relative;border:3px solid var(--mr);border-radius:8px;background:var(--cr)}
+.passos li::before{content:counter(p);position:absolute;left:16px;top:14px;width:42px;height:42px;border-radius:50%;background:var(--az);color:var(--mel2);display:grid;place-items:center;font-family:'Rammetto One'}
+.passos b{display:block;color:var(--az2)}
+form[data-pedido]{background:var(--az);color:#fff;padding:26px;border-radius:10px;border:3px solid var(--mr);box-shadow:6px 6px 0 var(--mel);max-width:640px}
+fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 18px}
+legend{font-family:'Rammetto One';font-size:1.3rem;color:var(--mel2);margin-bottom:10px}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:10px 14px;background:#fff;color:var(--mr);border-radius:6px;font-weight:700}
+form label:has(input[type=checkbox]:checked){background:var(--mel);color:var(--mr);outline:3px solid var(--mr)}
+form label:has(:focus-visible){outline:3px solid var(--mel2)}
+form input[type=text]{border-radius:6px;border:0;padding:0 12px;margin:6px 0 14px;color:var(--mr)}
+form [data-msg]{background:rgba(0,0,0,.25);padding:12px;border-radius:6px;margin-bottom:16px;font-size:.95rem}
+.duv details{border-bottom:2px solid var(--mr);padding:4px 0}
+.duv summary{font-weight:800;font-size:1.1rem;color:var(--az2)}
+.duv details p{padding:4px 0 16px;max-width:40em}
+.hor{background:var(--mr);color:var(--cr)}
+.hor h2{color:var(--mel2)}
+.hor table{border-collapse:collapse;width:100%;max-width:460px;margin:16px 0}
+.hor td{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.hor td:last-child{text-align:right;font-weight:800;color:var(--mel2)}
+footer.rod{background:var(--az2);color:#cfe0ff;padding:28px 0 110px;font-size:.9rem}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo .btn{width:100%}
+@media(min-width:820px){
+ .topo .g{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:620px}
+ .topo .ph{order:2;aspect-ratio:auto;height:100%}
+ .topo .tx{display:flex;flex-direction:column;justify-content:center;padding:60px 48px 60px max(22px,calc((100vw - 1120px)/2 + 22px))}
+ .vit{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .vit .card{grid-column:span 2}.vit .card:nth-child(4){grid-column:2/span 2}.vit .card:nth-child(5){grid-column:span 2}
+ .card:last-child .pic{aspect-ratio:1/1}
+ .casa .g{grid-template-columns:1fr 1fr;align-items:center}
+ .dep{grid-template-columns:1fr 1fr}.passos{grid-template-columns:repeat(3,1fr)}
+ .fixo{display:none}footer.rod{padding-bottom:28px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav><div class="w"><b>Pão de Mel</b><a data-btn data-botao-topo class="btn" href="https://wa.me/5514996665234?text=Oi%2C%20P%C3%A3o%20de%20Mel%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></nav>
+<header class="topo"><div class="g"><div class="tx"><span class="kick" data-abre="0">Padaria e confeitaria · Lins-SP</span>
+<h1 data-abre="1">Pão quente, do forno pra sua mesa</h1>
+<p data-abre="2">Pães assados, pão francês, pães recheados e mercearia no Jardim Eldorado. Escolha e peça pelo WhatsApp.</p>
+<div class="bts" data-cta-topo data-abre="3"><a data-btn class="btn" href="#monte">Monte seu pedido</a><a data-btn class="btn alt" href="#vitrine">Ver o que tem</a></div></div>
+<div class="ph"><img src="img/topo.jpg" alt="Bandeja de pães assados dourados" width="1152" height="648"></div></div></header>
+<div class="faixa"><div class="w"><strong>4,3</strong><span>nota no Google</span><span>111 avaliações</span><span>Aberto todo dia, desde as 6h</span></div></div>
+<section id="vitrine"><div class="w"><h2>O que sai da casa</h2><p class="sub">Toque em "Pedir esse" e a mensagem já vai pronta para o WhatsApp da padaria.</p><div class="vit"><article class="card" data-entra="foto"><div class="pic"><img src="img/pao-assado.jpg" alt="Pães assados" loading="lazy" width="900" height="900"></div><div class="cb"><h3>Pães assados</h3><p>Bandeja de pães dourados saindo do forno.</p><a data-btn class="b2" href="https://wa.me/5514996665234?text=Oi%2C%20P%C3%A3o%20de%20Mel%21%20Vim%20pelo%20site%20e%20quero%20p%C3%A3es%20assados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir esse</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/frances.jpg" alt="Pão francês" loading="lazy" width="900" height="900"></div><div class="cb"><h3>Pão francês</h3><p>Fileiras de pão francês, de casca dourada.</p><a data-btn class="b2" href="https://wa.me/5514996665234?text=Oi%2C%20P%C3%A3o%20de%20Mel%21%20Vim%20pelo%20site%20e%20quero%20p%C3%A3o%20franc%C3%AAs.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir esse</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/tomate.jpg" alt="Pão com tomate" loading="lazy" width="900" height="900"></div><div class="cb"><h3>Pão com tomate</h3><p>Pãozinho com tomate e orégano por cima.</p><a data-btn class="b2" href="https://wa.me/5514996665234?text=Oi%2C%20P%C3%A3o%20de%20Mel%21%20Vim%20pelo%20site%20e%20quero%20o%20p%C3%A3o%20com%20tomate.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir esse</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/queijo.jpg" alt="Pão com queijo" loading="lazy" width="900" height="900"></div><div class="cb"><h3>Pão com queijo</h3><p>Pão com queijo derretido e dourado por cima.</p><a data-btn class="b2" href="https://wa.me/5514996665234?text=Oi%2C%20P%C3%A3o%20de%20Mel%21%20Vim%20pelo%20site%20e%20quero%20o%20p%C3%A3o%20com%20queijo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir esse</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/mercearia.jpg" alt="Mercearia" loading="lazy" width="900" height="900"></div><div class="cb"><h3>Mercearia</h3><p>Prateleiras com biscoitos, balas e achocolatados.</p><a data-btn class="b2" href="https://wa.me/5514996665234?text=Oi%2C%20P%C3%A3o%20de%20Mel%21%20Vim%20pelo%20site%20e%20quero%20saber%20da%20mercearia.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir esse</a></div></article></div></div></section>
+<section class="casa"><div class="w g"><div data-entra="sobe"><h2>A casa</h2><p>Padaria e confeitaria no Jardim Eldorado, em Lins. Fachada azul, balcão de vidro e pão saindo do forno.</p><p style="margin-top:12px">Quem passa fala bem do atendimento e do pão fresquinho. Procure o toldo azul.</p></div>
+<div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada azul da Padaria Pão de Mel" loading="lazy" width="1400" height="788"></div></div></div></section>
+<div class="frase"><div class="w"><p data-palavras>Aberto todo dia, a partir das 6h da manhã.</p></div></div>
+<section><div class="w"><h2>Quem deu 5 estrelas</h2><p class="sub">Avaliações de clientes no Google.</p><div class="dep">
+<blockquote><div class="st">★★★★★</div><q>Ótimo atendimento pães fresquinhos produtos de boa qualidade</q><cite>Argin L., no Google</cite></blockquote>
+<blockquote><div class="st">★★★★★</div><q>Atendimento nota 10, e os pães é uma delícia, estão parabéns!</q><cite>Rosineti C., no Google</cite></blockquote></div></div></section>
+<section class="como"><div class="w"><h2>Como pedir</h2><ol class="passos" style="padding:0;margin-top:24px"><li><b>Marque o que quer</b>No formulário abaixo.</li><li><b>Toque em enviar</b>A mensagem se escreve sozinha.</li><li><b>Combine pelo WhatsApp</b>A padaria responde com o que tem e o valor.</li></ol></div></section>
+<section id="monte"><div class="w"><form data-pedido="5514996665234" data-oi="Oi, Pão de Mel! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="pães assados" checked>Pães assados</label><label><input type="checkbox" value="pão francês">Pão francês</label><label><input type="checkbox" value="pão com tomate">Pão com tomate</label><label><input type="checkbox" value="pão com queijo">Pão com queijo</label><label><input type="checkbox" value="itens da mercearia">Mercearia</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, quantos">
+<p data-msg aria-live="polite">Oi, Pão de Mel! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5514996665234" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv" style="background:#fff"><div class="w"><h2>Dúvidas</h2><div style="margin-top:20px;max-width:760px">
+<details><summary>Como faço um pedido?</summary><p>Marque os itens em "Monte seu pedido" e envie pelo WhatsApp.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a padaria passa pelo WhatsApp, na hora do pedido.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sábado, das 6h às 18h30. Domingo, das 6h às 12h30.</p></details>
+<details><summary>Onde fica?</summary><p>Jardim Eldorado, Lins - SP, CEP 16401-442.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details></div></div></section>
+<section class="hor"><div class="w"><h2>Horário e endereço</h2><table><tr><td>Segunda a sexta</td><td>6h às 18h30</td></tr><tr><td>Sábado</td><td>6h às 18h30</td></tr><tr><td>Domingo</td><td>6h às 12h30</td></tr></table><p>Jardim Eldorado, Lins - SP, 16401-442</p><p style="margin:20px 0"><a data-btn class="btn" href="https://wa.me/5514996665234?text=Oi%2C%20P%C3%A3o%20de%20Mel%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div></section>
+<footer class="rod"><div class="w">Padaria Confeitaria Pão de Mel · Lins-SP</div></footer>
+<div class="fixo" id="fixo"><a data-btn class="btn" href="https://wa.me/5514996665234?text=Oi%2C%20P%C3%A3o%20de%20Mel%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script></body></html>
